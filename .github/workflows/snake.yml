@@ -1,0 +1,52 @@
+name: Generate Contribution Snake
+
+on:
+  # Run once daily at 00:00 UTC
+  schedule:
+    - cron: "0 0 * * *"
+  # Allow manual execution from the Actions tab
+  workflow_dispatch:
+  # Trigger on push to default branch (supports both main and master)
+  push:
+    branches:
+      - main
+      - master
+
+# Least privilege: disable all workflow-level token permissions by default
+permissions: {}
+
+jobs:
+  generate:
+    name: Generate Contribution Grid Snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Only grant repository contents write access to push SVGs to the output branch
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Generate contribution grid snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Publish SVGs to output branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          OBJ_FMT=$(git rev-parse --show-object-format)
+          cd dist
+          git init --object-format="$OBJ_FMT" -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -m "Update contribution snake SVGs"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${{ github.repository }}.git" output
