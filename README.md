@@ -216,27 +216,6 @@ As a supporting extension to backend development, I am exploring how AI capabili
 - **RAG Systems:** Studying document chunking, embedding pipelines, vector retrieval, and grounded context assembly for domain-specific queries.
 - **AI Agents & MCP Servers:** Exploring tool-calling agents and the **Model Context Protocol (MCP)** to expose structured backend resources and actions safely.
 - **Intelligent Automation:** Applying AI-assisted workflows for code exploration and test scaffolding while maintaining human architectural review.
-
-<!-- ======================================================================= -->
-<!-- 06 · ENGINEERING LEARNING ROADMAP                                       -->
-<!-- ======================================================================= -->
-
-## 06 · Engineering Learning Roadmap
-
-Current self-directed progression ordered by priority:
-
-| Priority | Track | Focus |
-| :---: | :--- | :--- |
-| `01` | **Advanced Java** | Concurrency primitives, JVM memory model fundamentals, streams, and clean object design. |
-| `02` | **Spring Boot & Backend Architecture** | Layered service design, exception handling, testing (`MockMvc` / Testcontainers), and observability. |
-| `03` | **SQL & PostgreSQL** | Execution plans (`EXPLAIN ANALYZE`), indexing strategies, transactions, and isolation levels. |
-| `04` | **Redis & Caching** | Cache-aside patterns, expiration strategies, and rate-limiting structures. |
-| `05` | **Kafka & Event-Driven Architecture** | Topics, partitions, consumer groups, and asynchronous event pipelines. |
-| `06` | **Distributed Systems** | Replication, consensus concepts, idempotency, and partial failure handling. |
-| `07` | **System Design** | End-to-end architecture trade-offs for high-read and write-heavy backend services. |
-| `08` | **Cloud & Infrastructure** | Containerization with Docker, Linux process/networking basics, and cloud deployment fundamentals. |
-| `09` | **Practical AI Engineering** | Integrating RAG, tool-calling agents, and MCP servers into backend applications. |
-
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
@@ -245,10 +224,10 @@ Current self-directed progression ordered by priority:
 </div>
 
 <!-- ======================================================================= -->
-<!-- 07 · GITHUB ACTIVITY                                                    -->
+<!-- 06 · GITHUB ACTIVITY                                                    -->
 <!-- ======================================================================= -->
 
-## 07 · GitHub Activity
+## 06 · GitHub Activity
 
 <div align="center">
   <picture>
@@ -277,7 +256,7 @@ Current self-directed progression ordered by priority:
 <!-- 08 · PROFESSIONAL CONNECTIONS                                           -->
 <!-- ======================================================================= -->
 
-## 08 · Connect
+## 07 · Connect
 
 Open to **Backend / Software Engineering internships and early-career engineering opportunities**.
 
