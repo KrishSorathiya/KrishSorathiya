@@ -35,9 +35,8 @@
     <a href="#03--selected-engineering-projects">Projects</a> ·
     <a href="#04--backend-engineering-interests">Backend Focus</a> ·
     <a href="#05--ai-engineering">AI Engineering</a> ·
-    <a href="#06--engineering-learning-roadmap">Roadmap</a> ·
-    <a href="#07--github-activity">Activity</a> ·
-    <a href="#08--connect">Connect</a>
+    <a href="#06--github-activity">Activity</a> ·
+    <a href="#07--connect">Connect</a>
   </sub>
 </p>
 
